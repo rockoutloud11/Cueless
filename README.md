@@ -10,7 +10,7 @@ Cueless is not made by, affiliated with, or endorsed by Corsair. Corsair, iCUE a
 2. Download **Cueless-Setup** (the .exe file).
 3. Run it. Windows SmartScreen may warn about a new app. If it does, choose **More info**, then **Run anyway**.
 4. Setup shows one window. Choose the install folder and options, then press **Install**. Nothing is installed before that, and no administrator rights are needed for Cueless itself.
-   Setup also checks iCUE. If it's missing or out of date, a check box (on by default) downloads it from Corsair and installs or updates it after Cueless. Windows asks for permission for that part.
+   Setup also checks for Corsair's audio driver, which the EQ and mic boost need. If it's missing or out of date, a check box (on by default) downloads just the driver from Corsair and installs it after Cueless. iCUE isn't needed. Windows asks for permission once for that part, and a first install may need a restart.
 5. To open Cueless later, press the Windows key and type **Cueless**.
 
 To update, use **Check for updates** on Cueless's General tab. It downloads the new setup, installs it over your copy and keeps your settings.
@@ -48,13 +48,9 @@ The full guide is **Cueless help.txt**, installed with Cueless and opened from t
 ## Requirements
 
 - Windows 10 or 11, 64-bit.
-- Corsair's audio driver for the EQ and mic boost. It's installed with iCUE.
-- **iCUE must not be running.** iCUE and Cueless both try to control the headset and get in each other's way. Before using Cueless:
-  1. Quit iCUE: in the notification area, open iCUE's menu and choose Quit.
-  2. Stop iCUE starting with Windows: open Windows Settings, go to Apps, then Startup, and turn off **iCUE**.
-
-  Keep iCUE installed: Cueless needs its audio driver for the EQ and mic boost, and iCUE is still how you update the headset's firmware. Quit Cueless before opening iCUE for that.
-- Everything else works without any Corsair software.
+- Corsair's audio driver for the EQ and mic boost. Setup gets it from Corsair for you, so you don't need iCUE. Everything else works without any Corsair software.
+- **If you have iCUE, it must not be running.** iCUE and Cueless both try to control the headset. When Cueless starts and finds iCUE running or set to start with Windows, it offers to close iCUE and stop it starting.
+- **If you uninstall iCUE,** that also removes Corsair's audio driver. Run Cueless setup again afterwards and press **Install**. It installs over your copy, keeps your settings and puts the driver back.
 
 ## Firmware
 
